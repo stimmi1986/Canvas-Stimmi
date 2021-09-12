@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+  font-family: "Press Start 2P", cursive;
+  padding: 0px;
+  margin: 0px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  height: 5rem;
+  background: rgb(242, 242, 242);
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: space-around;
+  width: 30%;
+}
+
+.navbar ul li {
+  list-style: none;
+}
+
+.navbar ul li a {
+  position: relative;
+  display: inline-block;
+  text-transform: uppercase;
+  color: black;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  padding: 10px 15px;
+  background: rgb(242, 242, 242);
+}
+
+.navbar ul li a span {
+  position: absolute;
+  display: block;
+  background: black;
+}
+
+.navbar ul li a span:nth-child(1) {
+  left: 0px;
+  bottom: 0px;
+  width: 3px;
+  height: 100%;
+  transform: scaleY(0);
+  transform-origin: center top;
+  transition: transform 0.25s ease 0s;
+}
+.navbar ul li a:hover span:nth-child(1) {
+  transform: scaleY(1);
+  transform-origin: center bottom;
+  transition: transform 0.25s ease 0s;
+}
+
+.landing {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  background: rgb(255, 255, 100);
+}
+.custom-shape-divider-top-1631118600 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+}
+.custom-shape-divider-top-1631118600 svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 40px;
+}
+
+/*
+
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  min-height: 8vh;
+  background-color: rgb(255, 0, 0);
+}
+.logo {
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 20px;
+  display: flex;
+  width: 60%;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-evenly;
+  width: 35%;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.burger {
+  display: none;
+  cursor: pointer;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  margin: 4px;
+}
+
+.s1 {
+  height: 100vh;
+  width: 100vw;
+
+  background-color: blue;
+}
+
+.s2 {
+  height: 100vh;
+  width: 100vw;
+
+  background-color: blueviolet;
+}
+
+.s3 {
+  height: 100vh;
+  width: 100vw;
+
+  background-color: cyan;
+}
+
+.fin {
+  height: 100vh;
+  width: 100vw;
+
+  background-color: darkblue;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .nav-links {
+    position: absolute;
+    right: 0px;
+    height: 92vh;
+    top: 8vh;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    transform: translateX(100%);
+    transition: transform 0.5s ease-in;
+  }
+
+  .nav-links li {
+    opacity: 0;
+  }
+  .burger {
+    display: block;
+  }
+}
+
+.nav-active {
+  transform: translateX(0%);
+}
+
+@keyframes navLinkFade {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
