@@ -164,20 +164,33 @@
 /* endir á landing section */
 .footer{
   padding-top: 30px;
+  height: 20vh;
+  width: 100%;
+  background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+.name{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.icon{
   display: flex;
   justify-content: center;
-  height: 20vh;
+  align-items: center;
   width: 100%;
-  background: black;
-  color: #FFFFFF;
 }
-.social-icons{
+.icon ul{
   display: flex;
-  width: 100%;
-  height: 20vh;
+  padding-top: 15px;
+  width: 20%;
+  justify-content: space-between;
+  list-style: none;
 }
-.social-icons ul{
-  display: flex;
-  width: 100%;
-  height: 20vh;
+.icon ul li a img{
+  filter:grayscale();
+  background:rgb(255, 255, 255);
+  width: 40px;
+  height: 40px;
 }
