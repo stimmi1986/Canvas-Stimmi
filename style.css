@@ -133,11 +133,17 @@
   align-items: center;
   width: 100%;
   height: 100%;
-
 }
-.main-conteiner img {
-  width: 100px;
-  height: 100px;
+
+h1{
+  display: block;
+  animation-name: fade-in;
+  animation-duration: 4s;
+  animation-iteration-count: 3;
+}
+@keyframes fade-in{
+  from {opacity: 0;}
+  to {opacity: 1;}
 }
 
 .custom-shape-divider-bottom-1631623469 {
@@ -169,12 +175,7 @@
   background: rgb(0, 0, 0);
   color: rgb(255, 255, 255);
 }
-.name{
-  display: flex;
-  width: 100vw;
-  justify-content: center;
-  align-items: center;
-}
+
 .icon{
   display: flex;
   justify-content: center;
