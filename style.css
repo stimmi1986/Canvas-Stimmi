@@ -127,7 +127,7 @@
   fill: rgb(242, 242, 242);
 }
 
-.main-conteiner{
+.main-conteiner {
   position: absolute;
   display: flex;
   justify-content: center;
@@ -137,87 +137,110 @@
 }
 
 .styrmirorn {
+  transform: translateX(52px);
   -webkit-animation-name: styrmirorn;
   animation-name: styrmirorn;
-  -webkit-animation-duration: 1s;
-  animation-duration: 1s;
+  -webkit-animation-duration: 1.5s;
+  animation-duration: 1.5s;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  }
-  @-webkit-keyframes styrmirorn {
+}
+@-webkit-keyframes styrmirorn {
   0% {
-  opacity: 0;
-  -webkit-transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0) translateX(12px);
-  transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
+    opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
   }
   60% {
-  opacity: 1;
-  -webkit-transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  }
-  }
-  @keyframes styrmirorn {
-  0% {
-  opacity: 0;
-  -webkit-transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  }
-  60% {
-  opacity: 1;
-  -webkit-transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
+    opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0));
+    transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
   }
 }
+@keyframes styrmirorn {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  60% {
+    opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+  }
+}
+
 .arnarson {
+  transform: translateX(-52px);
   -webkit-animation-name: arnarson;
   animation-name: arnarson;
-  -webkit-animation-duration: 1s;
-  animation-duration: 1s;
+  -webkit-animation-duration: 1.5s;
+  animation-duration: 1.5s;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  }
-  @-webkit-keyframes arnarson {
+}
+@-webkit-keyframes arnarson {
   0% {
-  opacity: 0;
-  -webkit-transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
+    opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
   }
   60% {
-  opacity: 1;
-  -webkit-transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  }
-  }
-  @keyframes arnarson {
-  0% {
-  opacity: 0;
-  -webkit-transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  transform: scale3d(.1, .1, .1) translate3d(0, -1000px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  animation-timing-function: cubic-bezier(0.550, 0.055, 0.675, 0.190);
-  }
-  60% {
-  opacity: 1;
-  -webkit-transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  transform: scale3d(.475, .475, .475) translate3d(0, 60px, 0);
-  -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
-  animation-timing-function: cubic-bezier(0.175, 0.885, 0.320, 1);
+    opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
   }
 }
-.stimmi{
+@keyframes arnarson {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  60% {
+    opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+    animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
+  }
+}
+.stimmi {
   opacity: 0;
+  -webkit-animation-name: stimmi;
+  animation-name: stimmi;
+  -webkit-animation-duration: 1.5s;
+  animation-duration: 1.5s;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+  -webkit-animation-delay: 3s;
+  animation-delay: 3s;
+}
+
+@keyframes stimmi {
+  0% {
+    opacity: 0;
+  }
+  60% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 .custom-shape-divider-bottom-1631623469 {
@@ -241,7 +264,7 @@
   fill: #000000;
 }
 
-.footer{
+.footer {
   padding-top: 30px;
   height: 15vh;
   width: 100%;
@@ -249,81 +272,81 @@
   color: rgb(255, 255, 255);
 }
 
-.icon{
+.icon {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
 }
-.icon ul{
+.icon ul {
   display: flex;
   justify-content: space-around;
   padding-top: 15px;
   width: 40%;
   list-style: none;
 }
-.icon ul li a{
+.icon ul li a {
   width: 40px;
   height: 40px;
   text-decoration: none;
-  color:rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
 }
 
 .rotateInUpLeft {
   -webkit-animation-name: rotateInUpLeft;
   animation-name: rotateInUpLeft;
-  -webkit-animation-duration: 1.5s;
-  animation-duration: 1.5s;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
   -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  }
-  @-webkit-keyframes rotateInUpLeft {
+}
+@-webkit-keyframes rotateInUpLeft {
   0% {
-  -webkit-transform-origin: left bottom;
-  transform-origin: left bottom;
-  -webkit-transform: rotate3d(0, 0, 1, 45deg);
-  transform: rotate3d(0, 0, 1, 45deg);
-  opacity: 0;
+    -webkit-transform-origin: left bottom;
+    transform-origin: left bottom;
+    -webkit-transform: rotate3d(0, 0, 1, 45deg);
+    transform: rotate3d(0, 0, 1, 45deg);
+    opacity: 0;
   }
   100% {
-  -webkit-transform-origin: left bottom;
-  transform-origin: left bottom;
-  -webkit-transform: none;
-  transform: none;
-  opacity: 1;
+    -webkit-transform-origin: left bottom;
+    transform-origin: left bottom;
+    -webkit-transform: none;
+    transform: none;
+    opacity: 1;
   }
-  }
-  @keyframes rotateInUpLeft {
+}
+@keyframes rotateInUpLeft {
   0% {
-  -webkit-transform-origin: left bottom;
-  transform-origin: left bottom;
-  -webkit-transform: rotate3d(0, 0, 1, 45deg);
-  transform: rotate3d(0, 0, 1, 45deg);
-  opacity: 0;
+    -webkit-transform-origin: left bottom;
+    transform-origin: left bottom;
+    -webkit-transform: rotate3d(0, 0, 1, 45deg);
+    transform: rotate3d(0, 0, 1, 45deg);
+    opacity: 0;
   }
   100% {
-  -webkit-transform-origin: left bottom;
-  transform-origin: left bottom;
-  -webkit-transform: none;
-  transform: none;
-  opacity: 1;
+    -webkit-transform-origin: left bottom;
+    transform-origin: left bottom;
+    -webkit-transform: none;
+    transform: none;
+    opacity: 1;
   }
-} 
-.rotateInUpLeft:nth-child(1){
+}
+.rotateInUpLeft:nth-child(1) {
   animation-delay: 2.2s;
 }
-.rotateInUpLeft:nth-child(2){
+.rotateInUpLeft:nth-child(2) {
   animation-delay: 2.4s;
 }
-.rotateInUpLeft:nth-child(3){
+.rotateInUpLeft:nth-child(3) {
   animation-delay: 2.6s;
 }
-.rotateInUpLeft:nth-child(4){
+.rotateInUpLeft:nth-child(4) {
   animation-delay: 2.8s;
 }
-.rotateInUpLeft:nth-child(5){
+.rotateInUpLeft:nth-child(5) {
   animation-delay: 3s;
 }
-.rotateInUpLeft:nth-child(6){
+.rotateInUpLeft:nth-child(6) {
   animation-delay: 3.2s;
 }
