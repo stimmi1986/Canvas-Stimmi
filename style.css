@@ -5,105 +5,120 @@
   margin: 0px;
 }
 
-.navbar {
+body{
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
   align-items: center;
-  width: 100%;
-  height: 10vh;
-  background: rgb(242, 242, 242);
+  min-height: 100vh;
+  background: rgb(255, 255, 100);
+  overflow: hidden;
 }
-
-.navbar ul {
-  display: flex;
-  justify-content: space-around;
-  width: 100%;
+.vh{
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
 }
-
-.navbar ul li {
-  list-style: none;
-}
-
-.navbar ul li a {
+.navigation{
   position: relative;
-  display: inline-block;
-  text-transform: uppercase;
-  color: black;
-  font-size: 12px;
-  letter-spacing: 2px;
-  text-decoration: none;
-  padding: 10px 15px;
-  background: rgb(242, 242, 242);
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  transition: width 0.5s, height 0.5s;
+  transition-delay: 0s,0.75s;
+  z-index: 100000;
+  border-radius: 4px;
+  overflow: hidden;
 }
-
-.navbar ul li a span {
+.navigation.active{
+  width: 250px;
+  height: 350px;
+  transition: height 0.5s, width 0.5s;
+  transition-delay: 0s,0.75s;
+}
+.navigation .toggle{
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: #ff4081;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.navigation .toggle.active{
+  background: #2196f3;
+}
+.navigation .toggle::before {
+  content: '+';
   position: absolute;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  color: #fff;
+  font-weight: 400;
+  transition: 0.5s;
+}
+.navigation .toggle.active::before{
+  transform: rotate(315deg);
+}
+.navigation ul{
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+.navigation ul li {
+  position: relative;
+  list-style: none;
+  width: 100%;
+}
+.navigation ul li:hover{
+  background: #03a9f4;
+}
+.navigation ul li a {
+  position: relative;
   display: block;
-  background: black;
+  width: 100%;
+  display: flex;
+  text-decoration: none;
+  color: #154367
+}
+.navigation ul li a .icon{
+  position: relative;
+  display: block;
+  min-width: 50px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+}
+.navigation ul li a .icon .fa{
+  font-size: 24px;
+  color: #154367;
+}
+.navigation ul li a .title{
+position: relative;
+display: block;
+line-height: 50px;
+text-align: start;
+white-space: nowrap;
+}
+.navigation ul li:hover a .icon .fa,
+.navigation ul li:hover a .title{
+  color: #fff;
 }
 
-.navbar ul li a span:nth-child(1) {
-  left: 0px;
-  bottom: 0px;
-  width: 3px;
-  height: 100%;
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a:hover span:nth-child(1) {
-  transform: scaleY(1);
-  transform-origin: bottom;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a span:nth-child(2) {
-  left: 0px;
-  bottom: 0px;
-  width: 100%;
-  height: 3px;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a:hover span:nth-child(2) {
-  transform: scaleX(1);
-  transform-origin: right;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a span:nth-child(3) {
-  right: 0px;
-  top: 0px;
-  width: 100%;
-  height: 3px;
-  transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a:hover span:nth-child(3) {
-  transform: scaleX(1);
-  transform-origin: left;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a span:nth-child(4) {
-  right: 0px;
-  bottom: 0px;
-  width: 3px;
-  height: 100%;
-  transform: scaleY(0);
-  transform-origin: bottom;
-  transition: transform 0.3s ease 0s;
-}
-.navbar ul li a:hover span:nth-child(4) {
-  transform: scaleY(1);
-  transform-origin: top;
-  transition: transform 0.3s ease 0s;
-}
+
+
 /* endir á navbar */
 .landing {
-  position: relative;
   width: 100%;
-  height: 75vh;
-  background: rgb(255, 255, 100);
+  height: 85vh;
+  z-index: 1;
 }
 
 .main-conteiner {
@@ -113,6 +128,7 @@
   align-items: center;
   width: 100%;
   height: 100%;
+  z-index: 2;
 }
 
 .styrmirorn {
@@ -125,6 +141,7 @@
   animation-fill-mode: both;
   -webkit-animation-delay: 0.2s;
   animation-delay: 0.2s;
+  z-index: 3;
 }
 @-webkit-keyframes styrmirorn {
   0% {
@@ -177,6 +194,7 @@
   animation-fill-mode: both;
   -webkit-animation-delay: 0.2s;
   animation-delay: 0.2s;
+  z-index: 3;
 }
 @-webkit-keyframes arnarson {
   0% {
@@ -230,6 +248,7 @@
   animation-fill-mode: both;
   -webkit-animation-delay: 3.2s;
   animation-delay: 3.2s;
+  z-index: 3;
 }
 
 @keyframes stimmi {
@@ -270,20 +289,20 @@
   color: rgb(255, 255, 255);
 }
 
-.icon {
+.icons {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
 }
-.icon ul {
+.icons ul {
   display: flex;
   justify-content: space-around;
   padding-top: 15px;
   width: 40%;
   list-style: none;
 }
-.icon ul li a {
+.icons ul li a {
   width: 40px;
   height: 40px;
   text-decoration: none;
