@@ -26,22 +26,31 @@ body
 .styrmirorn {
   letter-spacing: 8px;
   -webkit-animation-name: styrmirorn;
+  animation-name: styrmirorn;
   -webkit-animation-duration: 3s;
+  animation-duration: 3s;
   -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
   -webkit-animation-delay: 0.2s;
+  animation-delay: 0.2s;
 }
 @keyframes styrmirorn {
   0% {
     opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
     transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
     animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
   }
   40% {
     opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
     transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
     animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
   }
   80% {
+    -webkit-transform: translateX(135px);
     transform: translateX(135px);
   }
 }
@@ -49,19 +58,27 @@ body
 .arnarson {
   letter-spacing: 8px;
   -webkit-animation-name: arnarson;
+  animation-name: arnarson;
   -webkit-animation-duration: 3s;
+  animation-duration: 3s;
   -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
   -webkit-animation-delay: 0.2s;
+  animation-delay: 0.2s;
 }
 @keyframes arnarson {
   0% {
     opacity: 0;
+    -webkit-transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
     transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
     animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
   }
   40% {
     opacity: 1;
+    -webkit-transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
     transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0);
+    -webkit-animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
     animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1);
   }
   80% {
@@ -72,9 +89,13 @@ body
   opacity: 0;
   font-size: 30px;
   letter-spacing: 8px;
+  -webkit-animation-name: stimmi;
   animation-name: stimmi;
+  -webkit-animation-duration: 2s;
   animation-duration: 2s;
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
+  -webkit-animation-delay: 3.2s;
   animation-delay: 3.2s;
 }
 
