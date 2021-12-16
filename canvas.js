@@ -3,13 +3,13 @@ const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 let particleArray = [];
-let adjustX = 10;
-let adjustY = 10;
+let adjustX = 0;
+let adjustY = 20;
 
 const mouse = {
     x: null,
     y: null,
-    radius: 100
+    radius: 150
 }
 
 window.addEventListener('mousemove', function(event){
@@ -17,8 +17,8 @@ window.addEventListener('mousemove', function(event){
     mouse.y = event.y;
 });
 
-ctx.fillStyle = '#0000FF';
-ctx.font = '35px verdana';
+ctx.fillStyle = '#FFF';
+ctx.font = '30px verdana';
 ctx.fillText('Stimmi', 0, 30);
 const textCoordinates = ctx.getImageData(0, 0, 100, 100);
 
@@ -29,10 +29,10 @@ class Particle {
         this.size = 3;
         this.baseX = this.x;
         this.baseY = this.y;
-        this.density = (Math.random() * 10) + 1;
+        this.density = (Math.random() * 15) + 1;
     }
     draw(){
-        ctx.fillStyle = '#0000FF';
+        ctx.fillStyle = '#000000';
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.closePath();
