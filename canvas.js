@@ -2,14 +2,15 @@ const canvas = document.getElementById('canvas1');
 const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
+
 let particleArray = [];
-let adjustX = 0;
-let adjustY = 20;
+let adjustX = 55;
+let adjustY = 25;
 
 const mouse = {
     x: null,
     y: null,
-    radius: 150
+    radius: 100
 }
 
 window.addEventListener('mousemove', function(event){
@@ -17,9 +18,9 @@ window.addEventListener('mousemove', function(event){
     mouse.y = event.y;
 });
 
-ctx.fillStyle = '#FFF';
-ctx.font = '30px verdana';
-ctx.fillText('Stimmi', 0, 30);
+ctx.fillStyle = 'Grey';
+ctx.font = '28px arial';
+ctx.fillText('Stimmi', 0, 21);
 const textCoordinates = ctx.getImageData(0, 0, 100, 100);
 
 class Particle {
@@ -32,7 +33,7 @@ class Particle {
         this.density = (Math.random() * 15) + 1;
     }
     draw(){
-        ctx.fillStyle = '#000000';
+        ctx.fillStyle = '#000';
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.closePath();
@@ -78,7 +79,6 @@ function init() {
     }
 }
 init();
-console.log(particleArray);
 
 function animate(){
     ctx.clearRect(0, 0, canvas.width, canvas.height);
