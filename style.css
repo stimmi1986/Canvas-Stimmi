@@ -1,154 +1,18 @@
-* {
-  font-family: 'Chewy', cursive;
-}
-
-body
-{
-  background: rgb(255, 255, 100);
-  padding: 0px;
-  margin: 0px;
+html, body {
+  margin: 0;
+  padding: 0;
   overflow: hidden;
-  box-sizing: border-box;
-}
-.canvas{
-  height: 85vh;
-  width: 100%;
-}
-#canvas1{
+  background: rgb(216, 216, 122);
 }
 
-.icons {
-  height: 15vh;
-  width: 100%;
-  background: rgb(0, 0, 0);
-  color: rgb(255, 255, 255);
+.canvas {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
-}
-.icons ul {
-  display: flex;
-  justify-content: space-around;
-  padding-top: 15px;
-  width: 40%;
-  list-style: none;
-}
-.icons ul li a {
-  width: 40px;
-  height: 40px;
-  text-decoration: none;
-  color: rgb(255, 255, 255);
+  height: 100vh;
+  width: 100vw;
 }
 
-.rotateInUpLeft {
-  animation-name: rotateInUpLeft;
-  animation-duration: 1s;
-  animation-fill-mode: both;
-}
-
-@keyframes rotateInUpLeft {
-  0% {
-    transform-origin: left bottom;
-    transform: rotate3d(0, 0, 1, 45deg);
-    opacity: 0;
-  }
-  100% {
-    transform-origin: left bottom;
-    transform: none;
-    opacity: 1;
-  }
-}
-.rotateInUpLeft:nth-child(1) {
-  animation-delay: 1.2s;
-}
-.rotateInUpLeft:nth-child(2) {
-  animation-delay: 1.4s;
-}
-.rotateInUpLeft:nth-child(3) {
-  animation-delay: 1.6s;
-}
-.rotateInUpLeft:nth-child(4) {
-  animation-delay: 1.8s;
-}
-.rotateInUpLeft:nth-child(5) {
-  animation-delay: 2s;
-}
-.rotateInUpLeft:nth-child(6) {
-  animation-delay: 2.2s;
-}
-
-@media (max-width: 1300px) {
-  body {
-    background-color: rgb(36, 84, 100);
-  }
-  .styrmirorn{
-    font-size: 20px;
-  }
-  .arnarson{
-    font-size: 20px;
-  }
-  .stimmi{
-    font-size: 30px;
-  }
-  .icons ul{
-    width: 60%;
-  } 
-}
-@media (max-width: 900px) {
-  body {
-    background-color: rgb(0, 255, 34);
-  }
-  .styrmirorn{
-    font-size: 25px;
-  }
-  .arnarson{
-    font-size: 25px;
-  }
-  .stimmi{
-    font-size: 25px;
-  }
-  .main{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .main-conteiner{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    width: 100%;
-    height: 45%;
-  }
-  .icons ul{
-    width: 70%;
-  }
-}
-@media (max-width: 415px) {
-  body {
-    width: 100%;
-    height: 100%;
-    background-color: rgb(0, 17, 255);
-    overflow: hidden;
-  }
-  .footer{
-    padding: 0px;
-  }
-  .icons ul{
-    width: 90%;
-  }
-}
-@media (-webkit-min-device-pixel-ratio: 4) {
-  body {
-    width: 100%;
-    height: 100%;
-    background-color: rgb(0, 17, 255);
-    overflow: hidden;
-  }
-  .footer{
-    padding: 0px;
-  }
-  .icons ul{
-    width: 90%;
-  }
+canvas {
+  display: block;
 }

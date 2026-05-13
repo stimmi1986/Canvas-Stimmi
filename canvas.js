@@ -4,8 +4,6 @@ canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
 let particleArray = [];
-let adjustX = 55;
-let adjustY = 25;
 
 const mouse = {
     x: null,
@@ -18,10 +16,18 @@ window.addEventListener('mousemove', function(event){
     mouse.y = event.y;
 });
 
+const text = 'Stimmi';
+const fontSize = 28;
 ctx.fillStyle = 'Grey';
-ctx.font = '28px arial';
-ctx.fillText('Stimmi', 0, 21);
-const textCoordinates = ctx.getImageData(0, 0, 100, 100);
+ctx.font = fontSize + 'px arial';
+const textWidth = Math.ceil(ctx.measureText(text).width);
+const textHeight = fontSize;
+ctx.fillText(text, 0, textHeight - 5);
+const textCoordinates = ctx.getImageData(0, 0, textWidth, textHeight);
+
+const scale = 10;
+const adjustX = canvas.width / (2 * scale) - textWidth / 2;
+const adjustY = canvas.height / (2 * scale) - textHeight / 2;
 
 class Particle {
     constructor(x, y){
@@ -73,7 +79,7 @@ function init() {
             if (textCoordinates.data[(y * 4 * textCoordinates.width) + (x * 4) + 3] > 128){
                 let positionX = x + adjustX;
                 let positionY = y + adjustY;
-                particleArray.push(new Particle(positionX * 10, positionY * 10));
+                particleArray.push(new Particle(positionX * scale, positionY * scale));
             }
         }
     }
